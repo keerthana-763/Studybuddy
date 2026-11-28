@@ -1,0 +1,6 @@
+{
+  "name": "StudyBuddy",
+  "description": "Upload your study notes and PDFs for grounded RAG chat, adaptive quizzes, flashcards, progress tracking, and retrieval evaluation.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
